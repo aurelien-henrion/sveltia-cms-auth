@@ -1,3 +1,7 @@
 name = "sveltia-cms-auth"
 main = "src/index.js"
 compatibility_date = "2026-11-11"
+
+# Garder les variables saisies dans le tableau de bord Cloudflare (ALLOWED_DOMAINS, etc.)
+# lors des déploiements : sinon Wrangler les efface.
+keep_vars = true
